@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Editor - DevToolkit</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+
+</head>
+<body>
+
+<a href="../../index.html" class="back-button">
+  <i class="fas fa-arrow-left"></i>
+  Back to Tools
+</a>
+
+<div class="tool-container">
+  <div class="tool-header">
+    <h1 class="tool-title">Image Editor</h1>
+    <p class="tool-subtitle">
+      Upload your image below, apply filters, rotate, and download the result.
+    </p>
+  </div>
+
+  <!-- Drag-and-Drop / Upload -->
+  <div class="drag-and-drop-area" id="drop-zone">
+    <p>
+      Drop your image here <br>
+      <span class="fa fa-upload fa-xxl"></span>
+    </p>
+    <p>or click to browse</p>
+    <button class="btn btn-primary" id="select-image-btn">Select Image</button>
+    <input type="file" id="upload" accept="image/*" style="display:none;">
+  </div>
+
+  <!-- Preview Area -->
+  <div class="preview-area" id="preview-area">
+    <div class="preview-container">
+      <img id="image" src="" alt="Image Preview">
+    </div>
+    <div class="controls">
+      <label>Brightness <input type="range" id="brightness" min="0" max="200" value="100"></label>
+      <label>Contrast <input type="range" id="contrast" min="0" max="200" value="100"></label>
+      <label>Grayscale <input type="range" id="grayscale" min="0" max="100" value="0"></label>
+      <label>Blur <input type="range" id="blur" min="0" max="10" value="0"></label>
+      <label>Rotate <input type="range" id="rotate" min="0" max="360" value="0"></label>
+    </div>
+    <div class="button-row">
+      <button class="btn btn-primary" id="download">Download</button>
+      <button class="btn btn-secondary" id="reset">Reset</button>
+    </div>
+  </div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
